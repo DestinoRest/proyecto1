@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de usuarios - DestinoRest</title>
+    <link rel="stylesheet" href="registro.css">
+    <script src="validar.js" defer></script>
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>DestinoRest</h1>
+        <h2>Crear una cuenta</h2>
+        <p>Regístrate para disfrutar de nuestros destinos turísticos.</p>
+
+        <form id="formularioRegistro">
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" required
+                   placeholder="Escribe tu nombre">
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" required
+                   placeholder="ejemplo@correo.com">
+
+            <label for="tipoUsuario">Tipo de usuario:</label>
+            <select id="tipoUsuario" required>
+                <option value="">Selecciona una opción</option>
+                <option value="turista">Turista</option>
+                <option value="prestador">Prestador de servicios</option>
+            </select>
+
+            <label for="contrasena">Contraseña:</label>
+            <input type="password" id="contrasena" required
+                   placeholder="Mínimo 6 caracteres">
+
+            <label for="confirmar">Confirmar contraseña:</label>
+            <input type="password" id="confirmar" required
+                   placeholder="Repite tu contraseña">
+
+            <button type="submit">Registrarme</button>
+
+            <p id="mensaje"></p>
+
+        </form>
+    </div>
+
+</body>
+</html>
