@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Prestador - DestinoRest</title>
+    <link rel="stylesheet" href="registro.css">
+    <script src="login_prestador.js" defer></script>
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>DestinoRest</h1>
+        <h2>Inicio de sesión</h2>
+
+        <p>Accede a tu cuenta de prestador turístico.</p>
+
+        <form id="formularioPrestador">
+
+            <label for="correo">Correo electrónico:</label>
+            <input
+                type="email"
+                id="correo"
+                placeholder="ejemplo@correo.com"
+                required
+            >
+
+            <label for="contrasena">Contraseña:</label>
+            <input
+                type="password"
+                id="contrasena"
+                placeholder="Ingresa tu contraseña"
+                required
+            >
+
+            <button type="submit" id="btnIngresar">
+                Iniciar sesión
+            </button>
+
+            <p id="mensaje" role="alert"></p>
+
+        </form>
+
+        <p>
+            ¿No tienes una cuenta?
+            <a href="registro.html">Regístrate aquí</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
